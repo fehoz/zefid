@@ -1,0 +1,4 @@
+[project]
+name = "zefid"
+version = "0.1.0"
+description = "zefid: compact log utility for rate bucket (python)"
